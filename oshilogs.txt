@@ -12,35 +12,45 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Dalimunthe =====
-[1]Dalimunthe  |19:03:15 | 10-12-2026| login OK @0xcynn | score=4770 rank=818
-[1]Dalimunthe  |19:03:15 | 10-12-2026| serverTime=2026-12-10T19:03:15.000Z local=2026-12-10T19:03:15.467Z
+[1]Dalimunthe  |20:18:43 | 11-12-2026| login OK @0xcynn | score=4790 rank=808
+[1]Dalimunthe  |20:18:43 | 11-12-2026| serverTime=2026-12-11T20:18:43.000Z local=2026-12-11T20:18:43.927Z
 --> [1]Dalimunthe menjalankan: Claim Daily
-[1]Dalimunthe  |19:03:16 | 10-12-2026| daily: OK +10 poin score=4780
---> [1]Dalimunthe menjalankan: Auto All Tasks (1 pending)
-[1]Dalimunthe  |19:03:17 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213086587465987 | proof=https://x.com/0xcynn/status/2131101885674398564
-[1]Dalimunthe  |19:03:17 | 10-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Dalimunthe  |19:03:18 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130865874659876 | proof=https://x.com/0xcynn/status/2131101894651269217
+[1]Dalimunthe  |20:18:45 | 11-12-2026| daily: OK +10 poin score=4800
+--> [1]Dalimunthe menjalankan: Auto All Tasks (6 pending)
+[1]Dalimunthe  |20:18:45 | 11-12-2026| [1/6] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/0xcynn/status/2131483478897017695
+[1]Dalimunthe  |20:18:45 | 11-12-2026| delay 10s...
+[1]Dalimunthe  |20:18:57 | 11-12-2026| [2/6] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/0xcynn/status/2131483474703885050
+[1]Dalimunthe  |20:18:57 | 11-12-2026| delay 10s...
+[1]Dalimunthe  |20:19:08 | 11-12-2026| [3/6] 23c50faa (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/0xcynn/status/2131483639349023383
+[1]Dalimunthe  |20:19:08 | 11-12-2026| delay 10s...
+[1]Dalimunthe  |20:19:19 | 11-12-2026| [4/6] c219f785 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/0xcynn/status/2131483459392567182
+[1]Dalimunthe  |20:19:19 | 11-12-2026| delay 10s...
+[1]Dalimunthe  |20:19:30 | 11-12-2026| [5/6] aeefe01a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/0xcynn/status/2131483665341408776
+[1]Dalimunthe  |20:19:30 | 11-12-2026| delay 10s...
+[1]Dalimunthe  |20:19:41 | 11-12-2026| [6/6] 820ce704 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/0xcynn/status/2131483644283932580
+[1]Dalimunthe  |20:19:41 | 11-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Dalimunthe  |20:19:42 | 11-12-2026| [1/1] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131430396298735 | proof=https://x.com/0xcynn/status/2131483816595207738
 --> [1]Dalimunthe menjalankan: Watch Anime
-[1]Dalimunthe  |19:03:18 | 10-12-2026| watch: semua video sudah completed
+[1]Dalimunthe  |20:19:42 | 11-12-2026| watch: semua video sudah completed
 --> [1]Dalimunthe menjalankan: Read Article
-[1]Dalimunthe  |19:03:19 | 10-12-2026| news: 38/38 artikel selesai dibaca
-[1]Dalimunthe  |19:03:19 | 10-12-2026| mint eligibility: {"userId":"1695425171220463616","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@0xrianda","status":"submitted","revision":"2bcd039d-b50a-4b91-8509-3c25093b951c"
-[1]Dalimunthe  |19:03:19 | 10-12-2026| news: semua artikel sudah dibaca
+[1]Dalimunthe  |20:19:43 | 11-12-2026| news: 38/38 artikel selesai dibaca
+[1]Dalimunthe  |20:19:43 | 11-12-2026| mint eligibility: {"userId":"1695425171220463616","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@0xrianda","status":"submitted","revision":"2bcd039d-b50a-4b91-8509-3c25093b951c"
+[1]Dalimunthe  |20:19:43 | 11-12-2026| news: semua artikel sudah dibaca
 --> [1]Dalimunthe menjalankan: Quiz Anime
 --> [1]Dalimunthe menjalankan: Music Missions (realtime, bisa lama!)
-[1]Dalimunthe  |19:03:20 | 10-12-2026| music: kedua misi sudah tercapai, stop
-[1]Dalimunthe  |19:03:21 | 10-12-2026| mission music-listens-10: sudah diklaim
-[1]Dalimunthe  |19:03:21 | 10-12-2026| mission music-minutes-30: sudah diklaim
-[1]Dalimunthe  |19:03:21 | 10-12-2026| mission anime-completed-3: sudah diklaim
+[1]Dalimunthe  |20:19:44 | 11-12-2026| music: kedua misi sudah tercapai, stop
+[1]Dalimunthe  |20:19:44 | 11-12-2026| mission music-listens-10: sudah diklaim
+[1]Dalimunthe  |20:19:44 | 11-12-2026| mission music-minutes-30: sudah diklaim
+[1]Dalimunthe  |20:19:44 | 11-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Dalimunthe menjalankan: Claim Missions
-[1]Dalimunthe  |19:03:21 | 10-12-2026| mission music-listens-10: sudah diklaim
-[1]Dalimunthe  |19:03:21 | 10-12-2026| mission music-minutes-30: sudah diklaim
-[1]Dalimunthe  |19:03:21 | 10-12-2026| mission anime-completed-3: sudah diklaim
+[1]Dalimunthe  |20:19:45 | 11-12-2026| mission music-listens-10: sudah diklaim
+[1]Dalimunthe  |20:19:45 | 11-12-2026| mission music-minutes-30: sudah diklaim
+[1]Dalimunthe  |20:19:45 | 11-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Dalimunthe menjalankan: Check Eligibility
 
 --- eligibility [1]Dalimunthe ---
-  @0xcynn | score=4770 rank=818
-  tasks    [#################---] 5/6
+  @0xcynn | score=4790 rank=808
+  tasks    [#####---------------] 2/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -51,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Dalimunthe menjalankan: Read Manga
-[1]Dalimunthe  |19:03:23 | 10-12-2026| manga: 0/13 chapter belum completed
+[1]Dalimunthe  |20:19:46 | 11-12-2026| manga: 0/13 chapter belum completed
 --> [1]Dalimunthe menjalankan: Get Gift
-[1]Dalimunthe  |19:03:24 | 10-12-2026| gift: 3/12 belum diterima
-[1]Dalimunthe  |19:03:25 | 10-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Dalimunthe  |19:03:27 | 10-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Dalimunthe  |19:03:29 | 10-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Dalimunthe  |20:19:48 | 11-12-2026| gift: 3/12 belum diterima
+[1]Dalimunthe  |20:19:48 | 11-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Dalimunthe  |20:19:50 | 11-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Dalimunthe  |20:19:53 | 11-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Dalimunthe menjalankan: Setup Profile
-[1]Dalimunthe  |19:03:32 | 10-12-2026| profile: bio="Simulate text" fav=kagura rewardAt=1791330483
-[1]Dalimunthe  |19:03:32 | 10-12-2026| profile: bonus sudah diklaim, skip
+[1]Dalimunthe  |20:19:55 | 11-12-2026| profile: bio="Simulate text" fav=kagura rewardAt=1791330483
+[1]Dalimunthe  |20:19:55 | 11-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Dalimunthe menjalankan: Bind Wallet
-[1]Dalimunthe  |19:03:32 | 10-12-2026| wallet: sudah terikat 7EvQgumG94... (solana)
+[1]Dalimunthe  |20:19:56 | 11-12-2026| wallet: sudah terikat 7EvQgumG94... (solana)
 
 == RINGKASAN ==
-- Dalimunthe: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Dalimunthe: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
